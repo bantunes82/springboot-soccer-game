@@ -1,8 +1,8 @@
 # AGENTS.md
 
 ## Toolchain
-- `.sdkmanrc`: Java `21.0.2-open`, Maven `3.9.16`. Run `sdk env` before building. Spring Boot 3.2.5. No Maven wrapper; use `mvn`.
-- Native builds and `nativeTest` need GraalVM CE 21 (e.g. 21.0.2+13.1) installed via SDKMAN, not the `.sdkmanrc` JDK.
+- `.sdkmanrc`: Java `21.0.2-open`, Maven `3.9.16`. Run `sdk env` before building. Spring Boot 4.2.0. No Maven wrapper; use `mvn`.
+- Native builds and `nativeTest` need GraalVM CE 25 (e.g. `25.3.4+1.r25-graalce`) installed via SDKMAN (GraalVM 21 fails with Spring Boot 4), not the `.sdkmanrc` JDK.
 - Docker must be running for everything except plain unit tests.
 
 ## Layout
